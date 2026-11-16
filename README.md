@@ -2,7 +2,7 @@
 Style guide and how-to for writing documentation using Material for MkDocs in Dyalog projects.
 
 ## How to Develop Docs
-We use Git submodules to include [centralised styles and assets](https://github.com/Dyalog/documentation-styles) to ensure consistent styles and enable updates from a single location that pervade all of our MkDocs-based documentation.
+We use Git submodules to include [centralised styles and assets](https://github.com/Dyalog/documentation-theme) to ensure a consistent theme and enable updates from a single location that pervade all of our MkDocs-based documentation.
 
 To make sure you have these, use the `--recurse-submodules` flag when you clone the repository:
 
