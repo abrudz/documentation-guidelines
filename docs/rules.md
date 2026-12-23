@@ -192,7 +192,7 @@ Every piece of APL code in the documentation, whether inline or in a code block,
 
 When the text refers to lines of a listing by number, for example, "lines `[45,47]` add the buttons to the form", check every reference against the listing, and check them again whenever the code or its numbering changes.
 
-Present code and its explanation in the same way throughout a document. Either explain a complete listing after it, or intersperse excerpts with the explanation, but do not use one style in some places and the other elsewhere.
+Present code and its explanation in the same way throughout a document. The usual form is a complete listing followed by a walk-through, in which each sentence that explains a group of lines ends with a colon and is followed by an excerpt of those lines, copied from the listing. Do not explain one listing in a bullet list of line numbers and another through excerpts.
 
 ## Code Blocks
 
@@ -298,7 +298,7 @@ Link to another page by its file path, including the `.md` extension, both withi
 
 Punctuation that belongs to the sentence goes outside the link text, not inside it. Write "[Chromium Embedded Framework (CEF)](https://example.com)." rather than "[Chromium Embedded Framework (CEF).](https://example.com)". Link only the words that name the target, so a trailing full stop, comma, or closing bracket stays unlinked.
 
-In a statement or expression, link only the keyword or name, not the whole statement: write ``[`:Signature`](#) `type ← fnname ...` `` and ``[`⎕ML`](#)`←2` ``, not ``[`:Signature type ← fnname ...`](#)`` or ``[`⎕ML←2`](#)``. Where the rest of the statement follows a space, put the space between the two code spans, as in the first example. A space at the start or end of a code span is not rendered, so ``[`:Access`](#)` Public` `` displays as ":AccessPublic".
+In a statement or expression, link only the keyword or name, not the whole statement. Keep the statement in one code element by writing it as HTML, with the link inside: `<code>[:Signature](signature.md) type ← fnname ...</code>` and `<code>[⎕ML](ml.md)←2</code>`, not ``[`:Signature type ← fnname ...`](signature.md)`` or ``[`⎕ML←2`](ml.md)``. Do not split the statement into adjacent code spans, as in ``[`:Signature`](signature.md) `type ← fnname ...` ``: that breaks one statement into two code elements, and the space between them is set in the body font. Markdown is still processed inside the `<code>` element, so the link keeps its `.md` form and MkDocs rewrites and checks it as usual; for the same reason, escape any `*`, `_`, or `<` in the statement.
 
 The PDF guides and cheat sheets of a release are published in the **files** directory of that release, with underscores in place of spaces, for example, `https://docs.dyalog.com/21.0/files/SALT_User_Guide.pdf`. The listing at `https://docs.dyalog.com/21.0/files/` shows which exist; confirm that a document is still published before linking it. The older form `https://docs.dyalog.com/latest/SALT%20User%20Guide.pdf` redirects to the v19.0 copy. From a documentation page, link a PDF relative to the page, so that each release links to its own copy. MkDocs does not rewrite such a link, so count one `../` for each level of the rendered URL below the version: `../../files/SALT_User_Guide.pdf` from `<guide>/<page>/`, and `../../../files/SALT_User_Guide.pdf` from `<guide>/<directory>/<page>/`.
 
