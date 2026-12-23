@@ -10,13 +10,15 @@ Address the reader as "you". Do not write in the first person: "you will see lat
 
 Describe behaviour in the present tense: "clicking the column heading sorts the list", not "will sort the list". The future tense is acceptable where it reads more naturally, or where it is genuinely about something that happens later.
 
-Although the documents are not currently translated, they should be written as if they could be. That means consideration of the language used...can it be understood and translated unambiguously? For example, "configure" should be used rather than "set up" as "set up" can be misunderstood. This might sound silly, but translation is not always done in context, and people can put single words into Google Translate (for example) and get random results! Idioms, colloquialisms, and foreign expressions (including Latin) should also be avoided; for example, use "exactly" or "precisely" rather than the Latin "verbatim".
+Although the documents are not currently translated, they should be written as if they could be. That means consideration of the language used...can it be understood and translated unambiguously? For example, "configure" should be used rather than "set up" as "set up" can be misunderstood. This might sound silly, but translation is not always done in context, and people can put single words into Google Translate (for example) and get random results! Idioms, colloquialisms, and foreign expressions (including Latin) should also be avoided; for example, use "exactly" or "precisely" rather than the Latin "verbatim", and "appears" rather than "springs into view".
 
 Language style will vary between documents. For example, the Language Reference Guide needs to be very precise and official whereas a User Guide can include less formal statements such as "You might notice that...".
 
 Do **not** use an apostrophe when pluralising an acronym ("CPU's today are..." = WRONG)
 
 Try to make documents future-proof (especially with respect to dates/version numbers, "coming soon", and so on). Variables can help with this!
+
+Document what the product does now, not what Dyalog Ltd plans or intends: remove statements such as "over time Dyalog intends to make Ride the default interface".
 
 Write so that a sentence cannot be misread. Avoid "so" when you mean "therefore", which is ambiguous; use "therefore", "meaning that", or another unambiguous connective. Set connectives such as "therefore" and "that is" off with commas, for example, "the setting is, therefore, still in effect". Write "the only" to state that something is unique: "`⎕TRAP` is the only system variable that ...", not "the one system variable that ...", which reads as informal and can be taken as a count.
 
@@ -56,9 +58,13 @@ Hyphenate a compound modifier before the noun it qualifies, and leave its elemen
 
 Set an introductory subordinate clause off with a comma, for example, "If `Ragged` is not set, then ...", "..., even if ...", and open a consequence with "Similarly, ...".
 
+Set off a coordinated phrase that interrupts a sentence with a comma on each side, for example, "might not be reused immediately, and might never be reused, depending on ...". Where "and" adds a separate point to a long clause, put a comma before it: "directives used by the Dyalog .NET Compiler, and are specific to Dyalog". Do not separate a closing phrase that says how something is done from its verb: write "resize the pane by dragging its title bar", not "resize the pane, by dragging its title bar".
+
+Write "prevent it from being invoked", not "prevent it being invoked".
+
 ## Terminology
 
-The following table lists correct terminology and terms to avoid. A complete list of the [approved names for glyphs and primitive functions/operators](https://docs.dyalog.com/latest/CheatSheet%20-%20Nomenclature%20-%20Functions%20and%20Operators.pdf) is also available.
+The following table lists correct terminology and terms to avoid. A complete list of the [approved names for glyphs and primitive functions/operators](https://docs.dyalog.com/21.0/files/CheatSheet_Terminology_Functions_and_Operators.pdf) is also available.
 
 **NOTE:** Although these terms are the correct ones to use, the documentation must always reflect the software. For example, if a field in the software uses "pdf" then the documentation should also use "pdf" when referring to that field content; the software usage always takes precedence.
 
@@ -89,7 +95,7 @@ The following table lists correct terminology and terms to avoid. A complete lis
 
 "Editor" and "Debugger" name the tools; "Edit window" and "Trace window" name individual windows. Use "Session window" when you mean the window; bare "Session" is ambiguous, as it can also mean the session file, the session object (`⎕SE`), or the running interpreter. When introducing a configuration parameter, use the full term "configuration parameter", not just "parameter". Link a configuration parameter inline to its own page (for example, `configuration-parameters/cfext/`), not to the general configuration-parameters page.
 
-Write a version with a lower-case "v", for example, "v19.0", not "V19.0".
+Write a version with a lower-case "v", for example, "v19.0", not "V19.0". The same applies to the versions of other products: "Ride v4", not "Ride 4" or "Ride D4".
 
 "System function" is the umbrella term: use it even for the sub-categories, as a system variable or system constant is still a system function; this keeps the documentation consistent.
 
@@ -124,6 +130,7 @@ Syntax:
 - System functions should be written in upper case, for example, ⎕OFF
 - System commands should be written in upper case, for example, )CLEAR
 - User commands should be written in upper camel case, with user command groups wtirren in upper case, for example, ]LINK.GetItemName
+- Control words and the other keywords that start with a colon should be written with an initial capital, as the Editor displays them, for example, `:Using`, `:EndIf`, and `:Access`. A quotation of a line from an example keeps the casing of the example.
 - Configuration parameters should be written in upper case if cross-platform; some of them are written in mixed case on Microsoft Windows, although this not case sensitive so upper case works there too. See the appropriate _Dyalog for `<operating system>` Installation and Configuration Guide_ for operating-system-specific casing if you're documenting a configuration parameter on a particular platform.
 
 ## Acronyms
@@ -179,8 +186,13 @@ Every piece of APL code in the documentation, whether inline or in a code block,
 - be minimal but complete.
 - not depend on any environment that the text does not state.
 - use relative, platform-neutral paths, unless the code is about a platform-specific path.
+- show version-specific strings, such as installation paths, virtual-directory names, URLs, and banners, for the current version. When updating one, check the whole string, not only its version number.
 - show results in the plain display, which assumes `]Boxing on` without showing the command that turns it on.
 - use `]Display` or `DISPLAY` only when the extra information earns its place: distinguishing an empty character vector from an empty numeric one, showing rank and prototype, or exposing a nested structure that the plain display flattens.
+
+When the text refers to lines of a listing by number, for example, "lines `[45,47]` add the buttons to the form", check every reference against the listing, and check them again whenever the code or its numbering changes.
+
+Present code and its explanation in the same way throughout a document. Either explain a complete listing after it, or intersperse excerpts with the explanation, but do not use one style in some places and the other elsewhere.
 
 ## Code Blocks
 
@@ -286,9 +298,19 @@ Link to another page by its file path, including the `.md` extension, both withi
 
 Punctuation that belongs to the sentence goes outside the link text, not inside it. Write "[Chromium Embedded Framework (CEF)](https://example.com)." rather than "[Chromium Embedded Framework (CEF).](https://example.com)". Link only the words that name the target, so a trailing full stop, comma, or closing bracket stays unlinked.
 
+In a statement or expression, link only the keyword or name, not the whole statement: write ``[`:Signature`](#) `type ← fnname ...` `` and ``[`⎕ML`](#)`←2` ``, not ``[`:Signature type ← fnname ...`](#)`` or ``[`⎕ML←2`](#)``. Where the rest of the statement follows a space, put the space between the two code spans, as in the first example. A space at the start or end of a code span is not rendered, so ``[`:Access`](#)` Public` `` displays as ":AccessPublic".
+
+The PDF guides and cheat sheets of a release are published in the **files** directory of that release, with underscores in place of spaces, for example, `https://docs.dyalog.com/21.0/files/SALT_User_Guide.pdf`. The listing at `https://docs.dyalog.com/21.0/files/` shows which exist; confirm that a document is still published before linking it. The older form `https://docs.dyalog.com/latest/SALT%20User%20Guide.pdf` redirects to the v19.0 copy. From a documentation page, link a PDF relative to the page, so that each release links to its own copy. MkDocs does not rewrite such a link, so count one `../` for each level of the rendered URL below the version: `../../files/SALT_User_Guide.pdf` from `<guide>/<page>/`, and `../../../files/SALT_User_Guide.pdf` from `<guide>/<directory>/<page>/`.
+
+Link the [Ride documentation](https://dyalog.github.io/ride/latest/) at the section that covers the topic, through its `latest` alias, for example, `https://dyalog.github.io/ride/latest/working_in_a_dyalog_session/#entering-apl-glyphs`. Put the link on the term in the sentence that needs it, rather than adding a sentence such as "For more information, see the Ride documentation".
+
+To refer the reader to the whole documentation set, link `https://www.dyalog.com/documentation/`, not the root of docs.dyalog.com.
+
 ## Miscellaneous
 
 Full stops should be followed by a single space, not a double space. Do not put a space before a full stop or comma, including immediately after a code span.
+
+Do not explain a convention that the Conventions page of the documentation defines, such as **[DYALOG]** for the installation directory, in a note or aside on another page; use it without comment.
 
 When using a dash in a sentence, use an en-dash not a hyphen. Write a numeric range with an unspaced en-dash, for example, "1–2147483647".
 
@@ -305,6 +327,8 @@ Make sure visible (rendered) parentheses are balanced.
 - Associate every pull request with an issue.
 - Name a branch after the issue it addresses, as `<issue-id>-slug`.
 - Close the issue from the merge message (`Closes #N`), not from a commit message.
+- Run a spell checker over every page that you change before asking for review.
+- A review comment that starts "Throughout" applies to the whole page, not only to the line it is attached to. Apply it everywhere on the page.
 
 ## Libraries: Operating System Differences
 

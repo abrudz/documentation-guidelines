@@ -98,7 +98,7 @@ Bold text is used for:
 Go to the **file** menu
 ```
 
-Write a path through menus, tabs or dialog boxes as its successive items in bold, separated by a greater-than sign, and reproduce each label exactly as the software shows it, including any trailing ellipsis: **Options** > **Configure...** rather than `Options/Configure/Keyboard Shortcuts`.
+Write a path through menus, tabs or dialog boxes as its successive items in bold, separated by a greater-than sign with a space on each side, and reproduce each label exactly as the software shows it, including any trailing ellipsis: **Options** > **Configure...** rather than `Options/Configure/Keyboard Shortcuts`.
 
 Go to the **file** menu
 { .example-output}
@@ -526,12 +526,12 @@ References to other documents should correctly name the document and be italicis
 <p class="example">Example</p>
 
 ```
-For more information on the _Clean_ function, see the [_SALT User Guide_](https://docs.dyalog.com/latest/SALT%20User%20Guide.pdf).
+For more information on the _Clean_ function, see the [_SALT User Guide_](../../files/SALT_User_Guide.pdf).
 ```
 
 <div class="example-output" markdown="1">
 
-For more information on the _Clean_ function, see the [_SALT User Guide_](https://docs.dyalog.com/latest/SALT%20User%20Guide.pdf).
+For more information on the _Clean_ function, see the [_SALT User Guide_](../../files/SALT_User_Guide.pdf).
 
 </div>>
 

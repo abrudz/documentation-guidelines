@@ -9,6 +9,12 @@ Prefer describing UI layout and behaviour in prose. A screenshot carries a maint
 
 Keep a set of related diagrams, on a page and across sibling pages, in one consistent visual style; if one is redrawn, match the others to it. Order a set of diagrams to match the order of the list or paragraph that introduces them.
 
+## Captions
+
+Give every screenshot and diagram a caption and an id, as shown under [Adding an Image](#adding-an-image), and refer to it by an empty link, which renders as its figure number: write `the Editor appears ([](#editordocked))`, not "the Editor appears, as illustrated below". An icon shown within a sentence or a table cell is not a figure and has no caption. Write the caption in sentence case, as for a table.
+
+Where the image files of a page are numbered, as `editor-1.png`, `editor-2.png`, and so on, keep the numbers in the order in which the images appear on the page, and renumber the files when the order changes.
+
 ## Adding an Image
 
 The Markdown way to add an image is a Markdown link preceded by an exclamation mark:
