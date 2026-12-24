@@ -35,12 +35,24 @@ which renders as:
 | content 1 | content 2 |
 | content 3 | content 4 | 
 
-You can also create row-, and col-spans with easily accessible syntax. See the [Tables-Extended](https://github.com/fumbles/tables_extended) documentation for details. 
+You can also create row-, and col-spans with easily accessible syntax. See the [Tables-Extended](https://github.com/fumbles/tables_extended) documentation for details.
+
+A row span covers a cell with content, the empty cells below it, and one final cell that holds an end marker such as `_-  -_` (the `-` centres the content vertically; `^` aligns it to the top and `=` to the bottom). Put the marker only in the last row of the span. A marker in every row ends the span after two rows, and each further marker becomes a cell of its own:
+
+```
+|Variant Option|Value|Effect|
+|---|:---:|---|
+|`J`|`0`|No journaling|
+|   |`1`|Journaling level `1`|
+|   |`2`|Journaling level `2`|
+|_-  -_|`3`|Journaling level `3`|
+```
+
 
 !!! note "Tables are for data, not layout"
     Tables should be used for data, not document structure or layout. Unless you have a good reason not to, do name your columns. Complex tables are hard to read on a screen. If you find yourself reaching for more complex table layouts, consider if there are better ways to present the information.
 
-When there is no other natural order, list the rows of a reference table in alphabetical order. Every row must earn its place, and every column must carry meaningful content for that row; do not list an item (for example, a deprecated facility) with no useful entry in a column. Use `&nbsp;` for a cell that is intentionally empty. Keep the wording of related rows parallel, for example, matching "enabled" and "disabled" descriptions.
+When there is no other natural order, list the rows of a reference table in alphabetical order. Every row must earn its place, and every column must carry meaningful content for that row; do not list an item (for example, a deprecated facility) with no useful entry in a column. Use `&nbsp;` for a cell that is intentionally empty, but not for a cell inside a row span, which must be empty for the span to continue. Keep the wording of related rows parallel, for example, matching "enabled" and "disabled" descriptions.
 
 Introduce a table with a sentence that says what it summarises. Where fuller detail follows the table, say so, for example, "each option is described in more detail below the table".
 
