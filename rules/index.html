@@ -872,7 +872,7 @@
 <p>Write "whether" rather than "whether or not"; keep "or not" only where both values are given, as in "whether (<code>1</code>) or not (<code>0</code>)".</p>
 <p>Do not preface a sentence with "Note that" or "Note also that", nor say "in order to" where "to" suffices; state the point directly.</p>
 <p>Do not use capitalisation for emphasis: write "only", not "ONLY". The same applies to a term set in capitals to mark it as a term: write "the session", "an external array", and "<code>⎕FCOPY</code> compacts the file", italicising the term on first use if it needs marking, rather than "SESSION", "EXTERNAL ARRAY" and "APL COMPACTS".</p>
-<p>Hyphenate a compound modifier before the noun it qualifies, and leave its elements in lower case: "operating-system-specific conventions", "a well-established convention". Without the hyphens the reader has to work out which words group together.</p>
+<p>Hyphenate a compound modifier before the noun it qualifies, and leave its elements in lowercase: "operating-system-specific conventions", "a well-established convention". Without the hyphens the reader has to work out which words group together.</p>
 <p>Set an introductory subordinate clause off with a comma, for example, "If <code>Ragged</code> is not set, then ...", "..., even if ...", and open a consequence with "Similarly, ...".</p>
 <p>Set off a coordinated phrase that interrupts a sentence with a comma on each side, for example, "might not be reused immediately, and might never be reused, depending on ...". Where "and" adds a separate point to a long clause, put a comma before it: "directives used by the Dyalog .NET Compiler, and are specific to Dyalog". Do not separate a closing phrase that says how something is done from its verb: write "resize the pane by dragging its title bar", not "resize the pane, by dragging its title bar".</p>
 <p>Write "prevent it from being invoked", not "prevent it being invoked".</p>
@@ -952,6 +952,10 @@
 <td>boolean</td>
 </tr>
 <tr>
+<td>uppercase, lowercase</td>
+<td>upper case, upper-case, lower case, lower-case</td>
+</tr>
+<tr>
 <td>Unix</td>
 <td>UNIX, unix</td>
 </tr>
@@ -978,11 +982,11 @@
 </tbody>
 </table>
 <p>"Editor" and "Debugger" name the tools; "Edit window" and "Trace window" name individual windows. Use "Session window" when you mean the window; bare "Session" is ambiguous, as it can also mean the session file, the session object (<code>⎕SE</code>), or the running interpreter. When introducing a configuration parameter, use the full term "configuration parameter", not just "parameter". Link a configuration parameter inline to its own page (for example, <code>configuration-parameters/cfext/</code>), not to the general configuration-parameters page.</p>
-<p>Write a version with a lower-case "v", for example, "v19.0", not "V19.0". The same applies to the versions of other products: "Ride v4", not "Ride 4" or "Ride D4".</p>
+<p>Write a version with a lowercase "v", for example, "v19.0", not "V19.0". The same applies to the versions of other products: "Ride v4", not "Ride 4" or "Ride D4".</p>
 <p>"System function" is the umbrella term: use it even for the sub-categories, as a system variable or system constant is still a system function; this keeps the documentation consistent.</p>
-<p>Write "variant operator" and "variant option" in lower case (capitalised only at the start of a sentence), and italicise the operator itself as the <em>variant</em> operator. Refer to an option as a "variant option", not a bare "variant".</p>
-<p>Write the common nouns that name language concepts in lower case, capitalised only at the start of a sentence: class, instance, interface, base class, namespace, method, property, field, event, constructor, destructor, and the like. They are ordinary nouns, not proper ones, and capitalising them mid-sentence gives them a weight they do not carry.</p>
-<p>Name a specific entity by its name, in code font, and leave the concept noun in lower case: write "the <code>Parrot</code> class", "an instance of <code>DomesticParrot</code>", and "the <code>BirdBehaviour</code> interface", not "the Parrot Class" or "Interface <code>BirdBehaviour</code>".</p>
+<p>Write "variant operator" and "variant option" in lowercase (capitalised only at the start of a sentence), and italicise the operator itself as the <em>variant</em> operator. Refer to an option as a "variant option", not a bare "variant".</p>
+<p>Write the common nouns that name language concepts in lowercase, capitalised only at the start of a sentence: class, instance, interface, base class, namespace, method, property, field, event, constructor, destructor, and the like. They are ordinary nouns, not proper ones, and capitalising them mid-sentence gives them a weight they do not carry.</p>
+<p>Name a specific entity by its name, in code font, and leave the concept noun in lowercase: write "the <code>Parrot</code> class", "an instance of <code>DomesticParrot</code>", and "the <code>BirdBehaviour</code> interface", not "the Parrot Class" or "Interface <code>BirdBehaviour</code>".</p>
 <p>Name a context specifically: avoid the vague "In APL" and write, for example, "In the Session".</p>
 <p>Best practice:</p>
 <table>
@@ -1013,11 +1017,11 @@
 <p>Name a version as "Dyalog v" followed by the number, for example, "Dyalog v20.0" or "from Dyalog v14.1 onwards". Do not write "Version 14.1" alone, and do not write "Dyalog APL version 20.0", which names the language where the product is meant.</p>
 <p>Syntax:</p>
 <ul>
-<li>System functions should be written in upper case, for example, ⎕OFF</li>
-<li>System commands should be written in upper case, for example, )CLEAR</li>
-<li>User commands should be written in upper camel case, with user command groups wtirren in upper case, for example, ]LINK.GetItemName</li>
+<li>System functions should be written in uppercase, for example, ⎕OFF</li>
+<li>System commands should be written in uppercase, for example, )CLEAR</li>
+<li>User commands should be written in upper camel case, with user command groups wtirren in uppercase, for example, ]LINK.GetItemName</li>
 <li>Control words and the other keywords that start with a colon should be written with an initial capital, as the Editor displays them, for example, <code>:Using</code>, <code>:EndIf</code>, and <code>:Access</code>. A quotation of a line from an example keeps the casing of the example.</li>
-<li>Configuration parameters should be written in upper case if cross-platform; some of them are written in mixed case on Microsoft Windows, although this not case sensitive so upper case works there too. See the appropriate <em>Dyalog for <code>&lt;operating system&gt;</code> Installation and Configuration Guide</em> for operating-system-specific casing if you're documenting a configuration parameter on a particular platform.</li>
+<li>Configuration parameters should be written in uppercase if cross-platform; some of them are written in mixed case on Microsoft Windows, although this not case sensitive so uppercase works there too. See the appropriate <em>Dyalog for <code>&lt;operating system&gt;</code> Installation and Configuration Guide</em> for operating-system-specific casing if you're documenting a configuration parameter on a particular platform.</li>
 </ul>
 <h2 id="acronyms">Acronyms</h2>
 <p>Industry-standard abbreviations and acronyms can be used without explanation, for example, HTTP or XML.</p>
@@ -1040,7 +1044,7 @@
 <li>use an unordered (bulleted) list when the order does not matter.</li>
 </ul>
 <p>Lists can be nested to a depth of three.</p>
-<p>Use full stops for your list items if they complete a sentence (in this situation the list items should start with lower case letters), otherwise leave them without a full stop. In all ordered lists and most unordered lists, full stops will usually be appropriate.</p>
+<p>Use full stops for your list items if they complete a sentence (in this situation the list items should start with lowercase letters), otherwise leave them without a full stop. In all ordered lists and most unordered lists, full stops will usually be appropriate.</p>
 <p>A list is not a single sentence split across its items. Where the items share a common logic, state it once in the lead-in line (or an admonition) above the list and let each item stand alone, rather than stringing the items together with connective phrases or trailing semicolons. For example, introduce a precedence order with "Each source overrides those below it:" and then list the bare source names.</p>
 <p>Do not use a numbered list where the numbering could imply an order or precedence that does not exist; use a bulleted list. If the numbers are genuinely part of each item's name, fold them into the item text and keep the list bulleted.</p>
 <h2 id="apl-code">APL Code</h2>
@@ -1105,8 +1109,8 @@ Wrong:
 <li><code>1</code> – sub-directories are scanned.</li>
 </ul>
 <h3 id="variant-options">Variant Options</h3>
-<p>A system function's variant options are documented under a "Variant Options" H2, with each option as an H3 named "Variant Option: <code>&lt;Name&gt;</code>". Set option names and their values in code font (<code>Wildcard</code>, <code>0</code>), open each with "The <code>&lt;Name&gt;</code> variant option ...", state the value constraints, and end with "The default is <code>&lt;value&gt;</code>." (state it plainly, not as "... if not specified"). Name the principal option explicitly ("The principal option is <code>Wildcard</code>"); if there is none, write "There is no principal option". State an absent option's assumed value, for example, "if <code>Unique</code> is not present, it is assumed to be <code>0</code>". </p>
-<p>Open the H2 with an introductory line that is consistent across all the system-function pages: name the <em>variant</em> operator, list the options (in code font, with a serial comma), and link to a captioned summarising table by an empty cross-reference, for example, "<code>⎕FCHK</code> supports three variant options, <code>Task</code>, <code>Repair</code>, and <code>Force</code>, specified using the <em>variant</em> operator <a href="#"><code>⍠</code></a>, summarised in <a href="#variantoptionsforfchk"></a>, and described in detail beneath it. The principal option is <code>Repair</code>." Give that table a caption, "Table: Variant options for <code>⎕FCHK</code> { #variantoptionsforfchk }". When several options share one H3, the heading stays singular: "Variant Option: <code>A</code>, <code>B</code>, and <code>C</code>".</p>
+<p>A system function's variant options are documented under a "Variant Options" H2, with each option as an H3 named "Variant Option: <code>&lt;Name&gt;</code>". Set option names and their values in code font (<code>Wildcard</code>, <code>0</code>), open each with "The <code>&lt;Name&gt;</code> variant option ...", state the value constraints, and end with "The default is <code>&lt;value&gt;</code>." (state it plainly, not as "... if not specified"). Name the principal option explicitly ("The principal option is <code>Wildcard</code>"); if there is none, write "There is no principal option". List the principal option first: in the introductory line, in the summarising table, and among the H3 sections. State an absent option's assumed value, for example, "if <code>Unique</code> is not present, it is assumed to be <code>0</code>". </p>
+<p>Open the H2 with an introductory line that is consistent across all the system-function pages: name the <em>variant</em> operator, list the options (in code font, with a serial comma), and link to a captioned summarising table by an empty cross-reference, for example, "<code>⎕FCHK</code> supports three variant options, <code>Repair</code>, <code>Task</code>, and <code>Force</code>, specified using the <em>variant</em> operator <a href="#"><code>⍠</code></a>, summarised in <a href="#variantoptionsforfchk"></a>, and described in detail beneath it. The principal option is <code>Repair</code>." Give that table a caption, "Table: Variant options for <code>⎕FCHK</code> { #variantoptionsforfchk }". The table has the columns Variant Option, Value, and Effect, with one row per value. Mark the principal option with <code>&lt;br&gt;&lt;small&gt;principal&lt;/small&gt;</code> after its name and the default value with <code>&lt;br&gt;&lt;small&gt;(default)&lt;/small&gt;</code> after the value, and put <code>_-  -_</code> in the Variant Option cell of each further row for the same option. When several options share one H3, the heading stays singular: "Variant Option: <code>A</code>, <code>B</code>, and <code>C</code>".</p>
 <p>In an example, force the display of a shy result with <code>⎕←</code>, not with <code>⊢</code> or <code>+</code>. Neither <code>⊢</code> nor <code>+</code> displays anything when the example is run under <strong>dyalogscript</strong>, and monadic <code>+</code> is <em>conjugate</em>, so it alters a complex result: <code>+2j3</code> is <code>2J¯3</code>.</p>
 <h2 id="deprecations">Deprecations</h2>
 <p>Describe a deprecated feature consistently:</p>
