@@ -52,7 +52,7 @@ Headings are denoted by a number of octothorpes (hashes) corresponding to the he
 ###### Heading 6 (H6)
 ```
 
-Headings should be written in [title case](https://en.wikipedia.org/wiki/Title_case#Chicago_Manual_of_Style). In a hyphenated compound, capitalise the first element but keep the second element lower case, for example, "Pattern-matching Rules" and "Two-digit Years". (Table captions, by contrast, use sentence case; see [Tables](./tables.md).)
+Headings should be written in [title case](https://en.wikipedia.org/wiki/Title_case#Chicago_Manual_of_Style). In a hyphenated compound, capitalise the first element but keep the second element lowercase, for example, "Pattern-matching Rules" and "Two-digit Years". (Table captions, by contrast, use sentence case; see [Tables](./tables.md).)
 
 Headings must be meaningful and descriptive; revisit any heading that does not clearly describe its section.
 

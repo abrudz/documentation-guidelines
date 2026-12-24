@@ -54,7 +54,7 @@ Do not preface a sentence with "Note that" or "Note also that", nor say "in orde
 
 Do not use capitalisation for emphasis: write "only", not "ONLY". The same applies to a term set in capitals to mark it as a term: write "the session", "an external array", and "`⎕FCOPY` compacts the file", italicising the term on first use if it needs marking, rather than "SESSION", "EXTERNAL ARRAY" and "APL COMPACTS".
 
-Hyphenate a compound modifier before the noun it qualifies, and leave its elements in lower case: "operating-system-specific conventions", "a well-established convention". Without the hyphens the reader has to work out which words group together.
+Hyphenate a compound modifier before the noun it qualifies, and leave its elements in lowercase: "operating-system-specific conventions", "a well-established convention". Without the hyphens the reader has to work out which words group together.
 
 Set an introductory subordinate clause off with a comma, for example, "If `Ragged` is not set, then ...", "..., even if ...", and open a consequence with "Similarly, ...".
 
@@ -86,6 +86,7 @@ The following table lists correct terminology and terms to avoid. A complete lis
 |note|NB, N.B.|
 |and so on|etc, etc., and so forth|
 |Boolean|boolean|
+|uppercase, lowercase|upper case, upper-case, lower case, lower-case|
 |Unix|UNIX, unix|
 |configuration parameter|environment variable|
 |32-bit width, 64-bit width (of the interpreter)|32-bit, 64-bit (as a noun)|
@@ -95,15 +96,15 @@ The following table lists correct terminology and terms to avoid. A complete lis
 
 "Editor" and "Debugger" name the tools; "Edit window" and "Trace window" name individual windows. Use "Session window" when you mean the window; bare "Session" is ambiguous, as it can also mean the session file, the session object (`⎕SE`), or the running interpreter. When introducing a configuration parameter, use the full term "configuration parameter", not just "parameter". Link a configuration parameter inline to its own page (for example, `configuration-parameters/cfext/`), not to the general configuration-parameters page.
 
-Write a version with a lower-case "v", for example, "v19.0", not "V19.0". The same applies to the versions of other products: "Ride v4", not "Ride 4" or "Ride D4".
+Write a version with a lowercase "v", for example, "v19.0", not "V19.0". The same applies to the versions of other products: "Ride v4", not "Ride 4" or "Ride D4".
 
 "System function" is the umbrella term: use it even for the sub-categories, as a system variable or system constant is still a system function; this keeps the documentation consistent.
 
-Write "variant operator" and "variant option" in lower case (capitalised only at the start of a sentence), and italicise the operator itself as the _variant_ operator. Refer to an option as a "variant option", not a bare "variant".
+Write "variant operator" and "variant option" in lowercase (capitalised only at the start of a sentence), and italicise the operator itself as the _variant_ operator. Refer to an option as a "variant option", not a bare "variant".
 
-Write the common nouns that name language concepts in lower case, capitalised only at the start of a sentence: class, instance, interface, base class, namespace, method, property, field, event, constructor, destructor, and the like. They are ordinary nouns, not proper ones, and capitalising them mid-sentence gives them a weight they do not carry.
+Write the common nouns that name language concepts in lowercase, capitalised only at the start of a sentence: class, instance, interface, base class, namespace, method, property, field, event, constructor, destructor, and the like. They are ordinary nouns, not proper ones, and capitalising them mid-sentence gives them a weight they do not carry.
 
-Name a specific entity by its name, in code font, and leave the concept noun in lower case: write "the `Parrot` class", "an instance of `DomesticParrot`", and "the `BirdBehaviour` interface", not "the Parrot Class" or "Interface `BirdBehaviour`".
+Name a specific entity by its name, in code font, and leave the concept noun in lowercase: write "the `Parrot` class", "an instance of `DomesticParrot`", and "the `BirdBehaviour` interface", not "the Parrot Class" or "Interface `BirdBehaviour`".
 
 Name a context specifically: avoid the vague "In APL" and write, for example, "In the Session".
 
@@ -127,11 +128,11 @@ Name a version as "Dyalog v" followed by the number, for example, "Dyalog v20.0"
 
 Syntax:
 
-- System functions should be written in upper case, for example, ⎕OFF
-- System commands should be written in upper case, for example, )CLEAR
-- User commands should be written in upper camel case, with user command groups wtirren in upper case, for example, ]LINK.GetItemName
+- System functions should be written in uppercase, for example, ⎕OFF
+- System commands should be written in uppercase, for example, )CLEAR
+- User commands should be written in upper camel case, with user command groups wtirren in uppercase, for example, ]LINK.GetItemName
 - Control words and the other keywords that start with a colon should be written with an initial capital, as the Editor displays them, for example, `:Using`, `:EndIf`, and `:Access`. A quotation of a line from an example keeps the casing of the example.
-- Configuration parameters should be written in upper case if cross-platform; some of them are written in mixed case on Microsoft Windows, although this not case sensitive so upper case works there too. See the appropriate _Dyalog for `<operating system>` Installation and Configuration Guide_ for operating-system-specific casing if you're documenting a configuration parameter on a particular platform.
+- Configuration parameters should be written in uppercase if cross-platform; some of them are written in mixed case on Microsoft Windows, although this not case sensitive so uppercase works there too. See the appropriate _Dyalog for `<operating system>` Installation and Configuration Guide_ for operating-system-specific casing if you're documenting a configuration parameter on a particular platform.
 
 ## Acronyms
 
@@ -164,7 +165,7 @@ Lists can ordered or unordered. You should:
 
 Lists can be nested to a depth of three.
 
-Use full stops for your list items if they complete a sentence (in this situation the list items should start with lower case letters), otherwise leave them without a full stop. In all ordered lists and most unordered lists, full stops will usually be appropriate.
+Use full stops for your list items if they complete a sentence (in this situation the list items should start with lowercase letters), otherwise leave them without a full stop. In all ordered lists and most unordered lists, full stops will usually be appropriate.
 
 A list is not a single sentence split across its items. Where the items share a common logic, state it once in the lead-in line (or an admonition) above the list and let each item stand alone, rather than stringing the items together with connective phrases or trailing semicolons. For example, introduce a precedence order with "Each source overrides those below it:" and then list the bare source names.
 
@@ -256,9 +257,9 @@ Where an argument or option takes a set of values, list them as "value – meani
 
 ### Variant Options
 
-A system function's variant options are documented under a "Variant Options" H2, with each option as an H3 named "Variant Option: `<Name>`". Set option names and their values in code font (`Wildcard`, `0`), open each with "The `<Name>` variant option ...", state the value constraints, and end with "The default is `<value>`." (state it plainly, not as "... if not specified"). Name the principal option explicitly ("The principal option is `Wildcard`"); if there is none, write "There is no principal option". State an absent option's assumed value, for example, "if `Unique` is not present, it is assumed to be `0`". 
+A system function's variant options are documented under a "Variant Options" H2, with each option as an H3 named "Variant Option: `<Name>`". Set option names and their values in code font (`Wildcard`, `0`), open each with "The `<Name>` variant option ...", state the value constraints, and end with "The default is `<value>`." (state it plainly, not as "... if not specified"). Name the principal option explicitly ("The principal option is `Wildcard`"); if there is none, write "There is no principal option". List the principal option first: in the introductory line, in the summarising table, and among the H3 sections. State an absent option's assumed value, for example, "if `Unique` is not present, it is assumed to be `0`". 
 
-Open the H2 with an introductory line that is consistent across all the system-function pages: name the _variant_ operator, list the options (in code font, with a serial comma), and link to a captioned summarising table by an empty cross-reference, for example, "`⎕FCHK` supports three variant options, `Task`, `Repair`, and `Force`, specified using the _variant_ operator [`⍠`](#), summarised in [](#variantoptionsforfchk), and described in detail beneath it. The principal option is `Repair`." Give that table a caption, "Table&#58; Variant options for `⎕FCHK` { #variantoptionsforfchk }". When several options share one H3, the heading stays singular: "Variant Option: `A`, `B`, and `C`".
+Open the H2 with an introductory line that is consistent across all the system-function pages: name the _variant_ operator, list the options (in code font, with a serial comma), and link to a captioned summarising table by an empty cross-reference, for example, "`⎕FCHK` supports three variant options, `Repair`, `Task`, and `Force`, specified using the _variant_ operator [`⍠`](#), summarised in [](#variantoptionsforfchk), and described in detail beneath it. The principal option is `Repair`." Give that table a caption, "Table&#58; Variant options for `⎕FCHK` { #variantoptionsforfchk }". The table has the columns Variant Option, Value, and Effect, with one row per value. Mark the principal option with `<br><small>principal</small>` after its name and the default value with `<br><small>(default)</small>` after the value, and put `_-  -_` in the Variant Option cell of each further row for the same option. When several options share one H3, the heading stays singular: "Variant Option: `A`, `B`, and `C`".
 
 In an example, force the display of a shy result with `⎕←`, not with `⊢` or `+`. Neither `⊢` nor `+` displays anything when the example is run under **dyalogscript**, and monadic `+` is _conjugate_, so it alters a complex result: `+2j3` is `2J¯3`.
 
