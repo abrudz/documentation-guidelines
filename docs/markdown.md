@@ -1,19 +1,5 @@
 # Markdown and MkDocs
 
-!!! Info "Information"
-    [Style_Guide_and_Best_Practice](https://wiki.bramley.dyalog.com/index.php/Style_Guide_and_Best_Practice) on the internal wiki covers:
-
-    - The structure to use for documents
-    - General rules to follow when writing, including language-related guidelines such as the use of Dyalog-specific terms, how to mention third-party products, and the use of abbreviations and acronyms.
-
-    Please make sure you follow these as well as the styles detailed on this page.
-
-Some aspects have been adapted in this document for use with Material for MkDocs:
-
-- [Headings](structure.md#headings)
-- [Code](code.md)
-- [Notes](admonitions.md)
-
 ## Markdown and HTML
 
 This document, and the documentation to which it refers, is written in Markdown.
