@@ -1,6 +1,6 @@
 # Tables
 
-!!! note "Tables are not standard Markdown"
+!!! Info "Information"
     Tables were not part of the original Markdown specification, but was popularised by the widely used [GitHub-Flavoured Markdown](https://github.github.com/gfm/) (GFM) dialect. 
     
 GFM table syntax only allows for the most basic of tables. To remedy this, we use the [Tables-Extended](https://github.com/fumbles/tables_extended) Markdown extension to allow for more elaborate tables, and the [caption](https://github.com/tobiasah/mkdocs-caption#readme) plugin for captions, automatic numbering and references.
@@ -49,7 +49,7 @@ A row span covers a cell with content, the empty cells below it, and one final c
 ```
 
 
-!!! note "Tables are for data, not layout"
+!!! Hint "Hints and Recommendations"
     Tables should be used for data, not document structure or layout. Unless you have a good reason not to, do name your columns. Complex tables are hard to read on a screen. If you find yourself reaching for more complex table layouts, consider if there are better ways to present the information.
 
 When there is no other natural order, list the rows of a reference table in alphabetical order. Every row must earn its place, and every column must carry meaningful content for that row; do not list an item (for example, a deprecated facility) with no useful entry in a column. Use `&nbsp;` for a cell that is intentionally empty, but not for a cell inside a row span, which must be empty for the span to continue. Keep the wording of related rows parallel, for example, matching "enabled" and "disabled" descriptions.
