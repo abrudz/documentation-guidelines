@@ -6,7 +6,7 @@ Use italics when:
 
 - introducing a new term, or using a defined technical term as a gloss, for example, a *shy* result, a *lossy* conversion, the *prototype*, a *pass-through* value. Mark the term with italics, not quotation marks, for example, "This feature is known as *pass-through localisation*"
 - naming a function or operator by its English name
-- an algebraic term is being used instead of the number, then it should be italicised to distinguish it from the postscript, for example, "the ith term" or "the nth time".
+- an algebraic term stands for the number in an [ordinal](language.md#ordinal-numbers), for example, "the _n_th time".
 
 When naming a primitive, give its English name in italics followed by its glyph in a code span, and link the first mention to the primitive's page, for example, [*format* (`⍕`)](#). Name any other glyph the same way, dropping the link where there is no page to link to, for example, "_quad_ (`⎕`)" rather than "the Quad symbol".
 

@@ -8,7 +8,7 @@ Every piece of APL code in the documentation, whether inline or in a code block,
 - use a form that does not depend on `⎕ML` wherever one serves equally well. For example, `1⊃X` picks the first item whatever the value of `⎕ML`, whereas monadic `⊃` is _first_ only when `⎕ML` is less than `2`, and _mix_ otherwise.
 - use array notation where appropriate.
 - follow the current recommendations of Dyalog Ltd, including:
-    - use `⎕←` rather than `⊢`, `⊣`, or `+` to display a shy result.
+    - use `⎕←` rather than `⊢`, `⊣`, or `+` to display a shy result. None of the others displays anything when the example is run under **dyalogscript**, and monadic `+` is _conjugate_, so it alters a complex result: `+2j3` is `2J¯3`.
     - use `⎕VGET` rather than _execute_ (`⍎`) to obtain the value of a name.
 - run as shown, with every result and error message exactly as the interpreter displays it.
 - define everything that it uses, or refer to a definition given earlier on the same page, for example, a definition that several examples share and that is given once at the top of the page. Do not refer to another page for a definition. Each page contains all the code that its examples need.
@@ -23,8 +23,6 @@ Every piece of APL code in the documentation, whether inline or in a code block,
 When the text refers to lines of a listing by number, for example, "lines `[45,47]` add the buttons to the form", check every reference against the listing, and check them again whenever the code or its numbering changes.
 
 Present code and its explanation in the same way throughout a document. The usual form is a complete listing followed by a walk-through, in which each sentence that explains a group of lines ends with a colon and is followed by an excerpt of those lines, copied from the listing. Do not explain one listing in a bullet list of line numbers and another through excerpts.
-
-In an example, force the display of a shy result with `⎕←`, not with `⊢` or `+`. Neither `⊢` nor `+` displays anything when the example is run under **dyalogscript**, and monadic `+` is _conjugate_, so it alters a complex result: `+2j3` is `2J¯3`.
 
 ## Code Font
 

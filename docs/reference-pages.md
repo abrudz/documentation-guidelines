@@ -4,7 +4,7 @@ Open a reference page with a brief statement of what the function or feature doe
 
 ## Values and Defaults
 
-State a parameter's default value inline, in parentheses, for example, "(default)". In a table's value column, mark it as `<small>(default)</small>`.
+State a parameter's default value inline, in parentheses, for example, "(default)", and in a [value table](tables.md), in the value's cell.
 
 Write "The default is `X`", not "If unset, the default is `X`": a default is by definition what applies when the parameter is not set, so the condition adds nothing.
 

@@ -61,8 +61,6 @@ Link can be downloaded from [https://github.com/Dyalog/link](https://github.com/
 
 Prefer organic links: put the link on the words of the sentence that name or describe the target, rather than adding words that point the reader to it. Do not append a parenthetical such as "(see [Name](#))", a clause such as ", which [Unrecovered Components](#) describes" or "as [Name](#) explains", or a sentence such as "For more information, see [Name](#)". Write "`R` is the numbers of [the components that the repair could not recover](#)", not "`R` is the numbers of the components that the repair could not recover, which [Unrecovered Components](#) describes". This applies to every link, whether to a section of the same page, another page, another guide, or an external site.
 
-Make the term itself the link within the running sentence; do not append a trailing "(see [Name])" parenthetical. (Reserve "See also" for pointing to a separate, closely related page.)
-
 ## What to Link
 
 Link the first mention of a function, operator, configuration parameter, or defined term to its reference page. When the target is a specific subsection, link to that subsection's anchor, not to the page as a whole.
