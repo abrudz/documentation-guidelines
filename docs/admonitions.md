@@ -12,7 +12,7 @@ They are denoted by three exclamation marks followed by the note type and title 
 
 We use a fixed set of admonition types for consistency.
 
-**Do not forget** to include the title text. The title text must be as shown below.
+Always include the title text, exactly as given for each of the [types](#types).
 
 ## Types
 

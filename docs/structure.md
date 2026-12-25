@@ -5,7 +5,7 @@
 In a MkDocs site, the left panel is defined by the organisation of the documentation source files and directories. Strive to keep this simple, and aim for fewer, larger files, instead of many smaller ones. The right panel is defined by each document's internal semantic structure (its headings sequence). We want a balance between the left and right navigation panels for several reasons:
 
 1. Fewer HTTP requests means a decrease in perceived latency.
-2. The MkDocs Material theme is designed with the two-panel navigation in mind. This means that if you write many, small documents with no internal sections, the presentation lools weird with large areas of whitespace.
+2. The MkDocs Material theme is designed with the two-panel navigation in mind. This means that if you write many, small documents with no internal sections, the presentation looks weird with large areas of whitespace.
 3. Especially for large sites, a large, multi-tiered left side is harder to operate, as opening large folded sections soon becomes confusing.
 
 Aim for a flatish structure, grouping logically related aspects into single Markdown documents.
@@ -46,7 +46,7 @@ Additionally, the MkDocs source may be used to render the documentation in diffe
 
 ## Lists
 
-Lists can ordered or unordered. You should:
+Lists can be ordered or unordered. You should:
 
 - use an ordered (numbered) list when the order in which steps are taken is important.
 - use an unordered (bulleted) list when the order does not matter.
@@ -89,7 +89,7 @@ Instructions are written as an ordered list. Blocks that contain instructions sh
 
 ---
 
-</div>>
+</div>
 
 ## Documenting an Interface
 

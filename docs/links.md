@@ -86,7 +86,7 @@ The [link text](#link-text) names the target.
 
 <div class="example-output" markdown="1">
 The [link text](#link-text) names the target.
-</div>>
+</div>
 
 ## Other Documents
 
@@ -102,7 +102,7 @@ The [_SALT User Guide_](../../files/SALT_User_Guide.pdf) describes the _Clean_ f
 
 The [_SALT User Guide_](../../files/SALT_User_Guide.pdf) describes the _Clean_ function.
 
-</div>>
+</div>
 
 The PDF guides and cheat sheets of a release are published in the **files** directory of that release, with underscores in place of spaces, for example, `https://docs.dyalog.com/21.0/files/SALT_User_Guide.pdf`. The listing at `https://docs.dyalog.com/21.0/files/` shows which exist; confirm that a document is still published before linking it. The older form `https://docs.dyalog.com/latest/SALT%20User%20Guide.pdf` redirects to the v19.0 copy. From a documentation page, link a PDF relative to the page, so that each release links to its own copy. MkDocs does not rewrite such a link, so count one `../` for each level of the rendered URL below the version: `../../files/SALT_User_Guide.pdf` from `<guide>/<page>/`, and `../../../files/SALT_User_Guide.pdf` from `<guide>/<directory>/<page>/`.
 

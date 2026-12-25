@@ -4,7 +4,7 @@
 
 The documentation uses U.K. English for spellings and grammar.
 
-Abbreviations should not be used (for example, shouldn't, can't, won't) and neither should emoticons.
+Do not use contractions (for example, shouldn't, can't, won't) or emoticons.
 
 Address the reader as "you". Do not write in the first person: "you will see later that ..." rather than "we shall see later that ...".
 
@@ -69,7 +69,7 @@ Set off a coordinated phrase that interrupts a sentence with a comma on each sid
 
 Hyphenate a compound modifier before the noun it qualifies, and leave its elements in lowercase: "operating-system-specific conventions", "a well-established convention". Without the hyphens the reader has to work out which words group together.
 
-Do **not** use an apostrophe when pluralising an acronym ("CPU's today are..." = WRONG)
+Do not use an apostrophe when pluralising an acronym: write "CPUs", not "CPU's".
 
 Full stops should be followed by a single space, not a double space. Do not put a space before a full stop or comma, including immediately after a code span.
 
@@ -83,7 +83,7 @@ Do not use capitalisation for emphasis: write "only", not "ONLY". The same appli
 
 ### Ordinal Numbers
 
-**NOTE:** The documentation, like the default Dyalog Session, uses an index origin of 1.
+The documentation, like the default Dyalog Session, uses an index origin of 1.
 
 Ordinal numbers:
 

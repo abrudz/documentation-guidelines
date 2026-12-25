@@ -4,7 +4,7 @@
 
 The following table lists correct terminology and terms to avoid. A complete list of the [approved names for glyphs and primitive functions/operators](https://docs.dyalog.com/21.0/files/CheatSheet_Terminology_Functions_and_Operators.pdf) is also available.
 
-**NOTE:** Although these terms are the correct ones to use, the documentation must always reflect the software. For example, if a field in the software uses "pdf" then the documentation should also use "pdf" when referring to that field content; the software usage always takes precedence.
+Although these terms are the correct ones to use, the documentation must always reflect the software. For example, if a field in the software uses "pdf" then the documentation should also use "pdf" when referring to that field content; the software usage always takes precedence.
 
 |**Use**|**Avoid**|
 |---|---|
@@ -56,9 +56,9 @@ Syntax:
 
 - System functions should be written in uppercase, for example, ⎕OFF
 - System commands should be written in uppercase, for example, )CLEAR
-- User commands should be written in upper camel case, with user command groups wtirren in uppercase, for example, ]LINK.GetItemName
+- User commands should be written in upper camel case, with user command groups written in uppercase, for example, ]LINK.GetItemName
 - Control words and the other keywords that start with a colon should be written with an initial capital, as the Editor displays them, for example, `:Using`, `:EndIf`, and `:Access`. A quotation of a line from an example keeps the casing of the example.
-- Configuration parameters should be written in uppercase if cross-platform; some of them are written in mixed case on Microsoft Windows, although this not case sensitive so uppercase works there too. When you document a configuration parameter for a particular platform, use the casing that the _Dyalog for `<operating system>` Installation and Configuration Guide_ gives for it.
+- Configuration parameters should be written in uppercase if cross-platform; some of them are written in mixed case on Microsoft Windows, where names are not case-sensitive and uppercase works too. When you document a configuration parameter for a particular platform, use the casing that the _Dyalog for `<operating system>` Installation and Configuration Guide_ gives for it.
 
 Write "variant operator" and "variant option" in lowercase (capitalised only at the start of a sentence), and italicise the operator itself as the _variant_ operator. Refer to an option as a "variant option", not a bare "variant".
 

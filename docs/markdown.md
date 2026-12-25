@@ -18,7 +18,7 @@ and
 This is some <strong>bold</strong> text with <a href="#">a link</a>.
 ```
 
-The [basic syntax page on markdownguide.org](https://www.markdownguide.org/basic-syntax/_) gives more examples of Markdown and the equivalent HTML.
+The [basic syntax page on markdownguide.org](https://www.markdownguide.org/basic-syntax/) gives more examples of Markdown and the equivalent HTML.
 
 Not only does Markdown render to HTML so that it can be viewed on any web browser, but you can also use HTML inside Markdown documents in order to apply custom styling with CSS or to create layouts which aren't possible with just Markdown.
 

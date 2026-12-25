@@ -46,7 +46,7 @@ The average of a vector (`+⌿÷≢`) is the sum divided by the tally.
 
 The average of a vector (`+⌿÷≢`) is the sum divided by the tally.
 
-</div>>
+</div>
 
 <p class="example">Example: non-APL code</p>
 
@@ -58,7 +58,7 @@ The average of a vector (`+⌿÷≢`) is the sum divided by the tally.
 
 <code class="language-nonAPL">getpid()</code> is common to all Unix platforms.
 
-</div>>
+</div>
 
 ## Code Blocks
 
