@@ -35,7 +35,7 @@ which renders as:
 | content 1 | content 2 |
 | content 3 | content 4 | 
 
-You can also create row-, and col-spans with easily accessible syntax. See the [Tables-Extended](https://github.com/fumbles/tables_extended) documentation for details.
+The extension also creates row spans and column spans.
 
 A row span covers a cell with content, the empty cells below it, and one final cell that holds an end marker such as `_-  -_` (the `-` centres the content vertically; `^` aligns it to the top and `=` to the bottom). Put the marker only in the last row of the span. A marker in every row ends the span after two rows, and each further marker becomes a cell of its own:
 

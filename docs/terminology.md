@@ -58,7 +58,7 @@ Syntax:
 - System commands should be written in uppercase, for example, )CLEAR
 - User commands should be written in upper camel case, with user command groups wtirren in uppercase, for example, ]LINK.GetItemName
 - Control words and the other keywords that start with a colon should be written with an initial capital, as the Editor displays them, for example, `:Using`, `:EndIf`, and `:Access`. A quotation of a line from an example keeps the casing of the example.
-- Configuration parameters should be written in uppercase if cross-platform; some of them are written in mixed case on Microsoft Windows, although this not case sensitive so uppercase works there too. See the appropriate _Dyalog for `<operating system>` Installation and Configuration Guide_ for operating-system-specific casing if you're documenting a configuration parameter on a particular platform.
+- Configuration parameters should be written in uppercase if cross-platform; some of them are written in mixed case on Microsoft Windows, although this not case sensitive so uppercase works there too. When you document a configuration parameter for a particular platform, use the casing that the _Dyalog for `<operating system>` Installation and Configuration Guide_ gives for it.
 
 Write "variant operator" and "variant option" in lowercase (capitalised only at the start of a sentence), and italicise the operator itself as the _variant_ operator. Refer to an option as a "variant option", not a bare "variant".
 

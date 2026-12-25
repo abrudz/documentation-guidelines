@@ -38,11 +38,11 @@ Links can use text other than the URL when linking to:
 <h4 class="example">Example</h4>
 
 ```
-See the [Link User Guide](https://dyalog.github.io/link) and...
+The [Link User Guide](https://dyalog.github.io/link) describes...
 ```
 
 <div class="example-output" markdown="1">
-See the [Link User Guide](https://dyalog.github.io/link) and...
+The [Link User Guide](https://dyalog.github.io/link) describes...
 </div>
 
 ### Other Links
@@ -77,18 +77,18 @@ Link out to an authoritative external source (for example, an ISO standard or a 
 
 ## Cross-references
 
-Do not refer to another part of a document by position. Replace phrases such as "the table below", "the following table", "see above", and "as shown below" with an actual cross-reference to the anchored target (see [Captions and References](./tables.md#captions-and-references)).
+Do not refer to another part of a document by position. Replace phrases such as "the table below", "the following table", "see above", and "as shown below" with an actual [cross-reference](./tables.md#captions-and-references) to the anchored target.
 
 ### Within the Same Document
 
 Reference to another section within the same document.
 
 ```
-See [Link Text](#link-text)
+The [link text](#link-text) names the target.
 ```
 
 <div class="example-output" markdown="1">
-See [Link Text](#link-text)
+The [link text](#link-text) names the target.
 </div>>
 
 ## Other Documents
@@ -98,12 +98,12 @@ References to other documents should correctly name the document and be italicis
 <p class="example">Example</p>
 
 ```
-For more information on the _Clean_ function, see the [_SALT User Guide_](../../files/SALT_User_Guide.pdf).
+The [_SALT User Guide_](../../files/SALT_User_Guide.pdf) describes the _Clean_ function.
 ```
 
 <div class="example-output" markdown="1">
 
-For more information on the _Clean_ function, see the [_SALT User Guide_](../../files/SALT_User_Guide.pdf).
+The [_SALT User Guide_](../../files/SALT_User_Guide.pdf) describes the _Clean_ function.
 
 </div>>
 
