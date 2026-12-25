@@ -152,7 +152,7 @@ Introduce full examples with:
 
 Where `<h*>` is a heading one level below the containing section. You must use an HTML `<h>` tag, both to include the `example` class and because headings written in HTML will not appear in the table of contents. Use "Example" for a single example and "Examples" when the section contains more than one.
 
-Exception – if there are several consecutive examples illustrating different things, they can each be introduced with "Example: <text\>" if that helps to clarify things for the reader. Precede every example, and every example sub-heading, with a brief explanation of what it demonstrates; do not show output for its own sake. An example's label may carry a platform qualifier, for example, "Example (Microsoft Windows)".
+Exception – if there are several consecutive examples illustrating different things, they can each be introduced with "Example: <text\>" if that helps to clarify things for the reader. Precede every example, and every example sub-heading, with a brief explanation of what it demonstrates; do not show output for its own sake. An example's label can carry a platform qualifier, for example, "Example (Microsoft Windows)".
 
 !!! Info "Information"
     The examples in this document use `<div class="example-output" markdown="1">` to provide a grey background that distinguishes examples from normal text. However, we do not use this convention in our actual documentation.

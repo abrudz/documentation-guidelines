@@ -23,7 +23,7 @@ The Markdown way to add an image is a Markdown link preceded by an exclamation m
 ![alt text here](image url)
 ```
 
-By using the [attribute list](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown/#attribute-lists) syntax we can add CSS classes, id, attributes etc, without resorting to HTML.
+By using the [attribute list](https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown/#attribute-lists) syntax we can add CSS classes, ids, other attributes, and so on, without resorting to HTML.
 
 ```other
 ![caption text here](image url){ width=300px #MyImgId }

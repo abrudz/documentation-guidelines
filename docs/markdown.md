@@ -73,7 +73,7 @@ The CSS defining the Dyalog-specific customisations are found in the locations s
 1. **main.css**
 2. **extra.css**
 
-These are not mandated by MkDocs, but any CSS files found in the directories specified in the `mkdocs.yml` file will be included. Note, however, that there is a lot more CSS injected as part of the rendering pipeline, specific to the [MkDocs Material](https://github.com/squidfunk/mkdocs-material) theme, defining things like navigation panels etc. There _are_ ways to hook into that, but this is not something we should encourage.
+These are not mandated by MkDocs, but any CSS files found in the directories specified in the `mkdocs.yml` file will be included. Note, however, that there is a lot more CSS injected as part of the rendering pipeline, specific to the [MkDocs Material](https://github.com/squidfunk/mkdocs-material) theme, defining things such as the navigation panels. There _are_ ways to hook into that, but this is not something we should encourage.
 
 As a "run of the mill" documentation contributor, you should rarely need to consider the CSS.
 

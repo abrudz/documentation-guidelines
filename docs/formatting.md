@@ -49,7 +49,7 @@ Do not use bold to emphasise ordinary words in running text; reserve it for the 
 
 When referring to keyboard shortcuts, such as those controlled by `⎕KL` on Microsoft Windows, put the code in angle brackets and make it bold.
 
-Closing angle brackets must be escaped with a backslash (e.g. `**<keycode\>**`). This applies to any literal `<` in prose, not only keycodes: escape it as `&lt;`, because unescaped angle-bracket content is silently stripped as an HTML tag when rendered. Introduce a command by its italicised English name followed by the bold command code in parentheses, then use the bold code alone thereafter, for example, "the *Reformat* command (**<RD\>**)".
+Closing angle brackets must be escaped with a backslash (for example, `**<keycode\>**`). This applies to any literal `<` in prose, not only keycodes: escape it as `&lt;`, because unescaped angle-bracket content is silently stripped as an HTML tag when rendered. Introduce a command by its italicised English name followed by the bold command code in parentheses, then use the bold code alone thereafter, for example, "the *Reformat* command (**<RD\>**)".
 
 Example
 { .example}

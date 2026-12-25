@@ -42,7 +42,7 @@ Try to avoid multiple consecutive headings with no intervening text. If two cons
 
 Crucially, every document *must* start with an H1, and the heading sequence should never have gaps: when increasing nesting depth, an H{X} should only be followed by H{X+1}. Headings describe the semantic (the "meaning") structure of the document, not the layout. MkDocs rely on the semantic structure to lay out its left, and right navigational panels. 
 
-Additionally, the MkDocs source may be used to render the documentation in different formats, such as CHM and PDF, and these conversions may depend on the correct semantic documentation structure.
+Additionally, the MkDocs source can be used to render the documentation in different formats, such as CHM and PDF, and these conversions can depend on the correct semantic documentation structure.
 
 ## Lists
 
