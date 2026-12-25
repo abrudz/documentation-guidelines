@@ -60,7 +60,7 @@ Keep terminal punctuation consistent across parallel cells, matching the neighbo
 
 When a reference table mixes functions and operators, group all functions before all operators rather than interleaving them by another sort key.
 
-Give a value table, such as a variant-option or flags table, a heading row and one row per value, and mark the default value in its cell with `<small>(default)</small>` rather than in a separate Default column. [Variant Options](rules.md#variant-options) describes the exception for options whose values are open-ended.
+Give a value table, such as a variant-option or flags table, a heading row and one row per value, and mark the default value in its cell with `<small>(default)</small>` rather than in a separate Default column. [Variant Options](reference-pages.md#variant-options) describes the exception for options whose values are open-ended.
 
 ## Captions and References
 

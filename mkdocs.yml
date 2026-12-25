@@ -40,9 +40,17 @@ extra_css:
   - documentation-assets/css/extra.css
   - styles/style-guide.css
 nav:
-  - Home: index.md
-  - Rules for Writing Documentation: rules.md
-  - Style Guide: style.md
-  - Images: images.md
-  - Tables: tables.md
-  - CSS: css.md
+  - Introduction: index.md
+  - Writing:
+      - Language: language.md
+      - Terminology: terminology.md
+  - Page Content:
+      - Page Structure: structure.md
+      - Admonitions: admonitions.md
+      - APL Code and Examples: code.md
+      - Links: links.md
+      - Tables: tables.md
+      - Figures: figures.md
+      - Formatting: formatting.md
+  - Reference Pages: reference-pages.md
+  - Markdown and MkDocs: markdown.md

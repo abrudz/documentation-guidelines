@@ -1,4 +1,4 @@
-# Figures with Captions
+# Figures
 
 !!! Info "Information"
     We use the [caption](https://github.com/tobiasah/mkdocs-caption#readme) plugin to automatically number and cross-reference figures and tables in Material for MkDocs.
