@@ -10,7 +10,7 @@
       
       
       
-        <link rel="next" href="rules/">
+        <link rel="next" href="language/">
       
       
         
@@ -68,7 +68,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#dyalog-documentation-style-guide" class="md-skip">
+        <a href="#dyalog-documentation-guidelines" class="md-skip">
           Skip to content
         </a>
       
@@ -103,7 +103,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Home
+              Introduction
             
           </span>
         </div>
@@ -114,6 +114,48 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
     
     
       <div class="md-header__source">
@@ -198,7 +240,7 @@
   <span class="md-ellipsis">
     
   
-    Home
+    Introduction
   
 
     
@@ -216,7 +258,7 @@
   <span class="md-ellipsis">
     
   
-    Home
+    Introduction
   
 
     
@@ -255,10 +297,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#to-do" class="md-nav__link">
+  <a href="#how-the-guidelines-are-organised" class="md-nav__link">
     <span class="md-ellipsis">
       
-        To Do
+        How the Guidelines Are Organised
       
     </span>
   </a>
@@ -266,21 +308,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#markdown-and-html" class="md-nav__link">
+  <a href="#contributing" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Markdown and HTML
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#resources" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Resources
+        Contributing
       
     </span>
   </a>
@@ -301,15 +332,67 @@
   
   
   
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writing
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Writing
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="rules/" class="md-nav__link">
+      <a href="language/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Rules for Writing Documentation
+    Language
   
 
     
@@ -321,22 +404,23 @@
     </li>
   
 
-    
-      
-      
+              
+            
+              
+                
   
   
   
   
     <li class="md-nav__item">
-      <a href="style/" class="md-nav__link">
+      <a href="terminology/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Style Guide
+    Terminology
   
 
     
@@ -348,6 +432,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
       
       
@@ -355,15 +447,67 @@
   
   
   
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Page Content
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Page Content
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
     <li class="md-nav__item">
-      <a href="images/" class="md-nav__link">
+      <a href="structure/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Images
+    Page Structure
   
 
     
@@ -375,9 +519,94 @@
     </li>
   
 
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="admonitions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
     
-      
-      
+  
+    Admonitions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APL Code and Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="links/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Links
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
   
   
   
@@ -402,6 +631,70 @@
     </li>
   
 
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="figures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Figures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="formatting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formatting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
       
       
@@ -410,14 +703,41 @@
   
   
     <li class="md-nav__item">
-      <a href="css/" class="md-nav__link">
+      <a href="reference-pages/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    CSS
+    Reference Pages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="markdown/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Markdown and MkDocs
   
 
     
@@ -470,10 +790,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#to-do" class="md-nav__link">
+  <a href="#how-the-guidelines-are-organised" class="md-nav__link">
     <span class="md-ellipsis">
       
-        To Do
+        How the Guidelines Are Organised
       
     </span>
   </a>
@@ -481,21 +801,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#markdown-and-html" class="md-nav__link">
+  <a href="#contributing" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Markdown and HTML
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#resources" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Resources
+        Contributing
       
     </span>
   </a>
@@ -522,35 +831,25 @@
   
 
 
-<h1 id="dyalog-documentation-style-guide">Dyalog Documentation Style Guide</h1>
+<h1 id="dyalog-documentation-guidelines">Dyalog Documentation Guidelines</h1>
 <h2 id="introduction">Introduction</h2>
 <p>These guidelines collect a large number of rules, and no contributor is expected to remember or apply every one of them. Their purpose is to keep the documentation consistent, not to discourage you from contributing.</p>
 <p>You are welcome to use AI tools to help you follow the rules: giving an assistant your draft together with the relevant parts of this guide is an effective way to find anything you have missed. Equally, if a contribution does not follow every rule, there is no need to worry, because Dyalog uses AI in the same way to make contributions compliant with these guidelines before they are published. Please focus on the content, and leave this final adjustment to Dyalog.</p>
-<h2 id="to-do">To Do</h2>
+<h2 id="how-the-guidelines-are-organised">How the Guidelines Are Organised</h2>
+<p>The guidelines are grouped by subject:</p>
 <ul>
-<li>references in HTML vs. PDF</li>
-<li>consider linking to specific document versions in references to other documents</li>
+<li><a href="language/">Language</a> and <a href="terminology/">Terminology</a> cover the words: spelling, grammar, punctuation, and the names of things.</li>
+<li><a href="structure/">Page Structure</a>, <a href="admonitions/">Admonitions</a>, <a href="code/">APL Code and Examples</a>, <a href="links/">Links</a>, <a href="tables/">Tables</a>, <a href="figures/">Figures</a>, and <a href="formatting/">Formatting</a> cover how a page is put together.</li>
+<li><a href="reference-pages/">Reference Pages</a> covers the conventions for configuration parameters and system functions.</li>
+<li><a href="markdown/">Markdown and MkDocs</a> covers the source format and the site build.</li>
 </ul>
-<h2 id="markdown-and-html">Markdown and HTML</h2>
-<p>This document, and the documentation to which it refers, is written in Markdown.</p>
-<p>Markdown is a markup language for formatting text documents. It is designed to be simple and legible even in raw form. For example, compare</p>
-<pre class="highlight"><code class="language-markdown"># My Heading
-This is some **bold** text with [a link](#).</code></pre>
-<p>and</p>
-<pre class="highlight"><code class="language-HTML">&lt;h1&gt;My Heading&lt;/h1&gt;
-This is some &lt;strong&gt;bold&lt;/strong&gt; text with &lt;a href="#"&gt;a link&lt;/a&gt;.</code></pre>
-<p>For more examples of markdown and equivalent HTML, see the <a href="https://www.markdownguide.org/basic-syntax/_">basic syntax page on markdownguide.org</a>.</p>
-<p>Not only does Markdown render to HTML so that it can be viewed on any web browser, but you can also use HTML inside Markdown documents in order to apply custom styling with CSS or to create layouts which aren't possible with just Markdown.</p>
-<p>In general, it is best to try and stick to just Markdown where possible because maintaining a set of custom CSS classes and styles can be cumbersome. Sometimes it is convenient to <a href="style/#markdown-inside-html">include markdown inside HTML tags</a>.</p>
-<h2 id="resources">Resources</h2>
+<h2 id="contributing">Contributing</h2>
 <ul>
-<li><a href="https://www.mkdocs.org/">MkDocs</a></li>
-<li><a href="https://squidfunk.github.io/mkdocs-material/">MkDocs Material</a> theme</li>
-<li><a href="https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown/">Markdown extensions</a> available in Material</li>
-<li><a href="https://squidfunk.github.io/mkdocs-material/setup/extensions/python-markdown/?h=attribute+lists#attribute-lists">Attribute lists</a></li>
-<li><a href="https://github.github.com/gfm/">GitHub Flavored Markdown Spec</a></li>
-<li><a href="https://github.com/fumbles/tables_extended">Extended Markdown tables</a></li>
-<li><a href="https://github.com/tobiasah/mkdocs-caption#readme">Captions</a></li>
+<li>Associate every pull request with an issue.</li>
+<li>Name a branch after the issue it addresses, as <code>&lt;issue-id&gt;-slug</code>.</li>
+<li>Close the issue from the merge message (<code>Closes #N</code>), not from a commit message.</li>
+<li>Run a spell checker over every page that you change before asking for review.</li>
+<li>A review comment that starts "Throughout" applies to the whole page, not only to the line it is attached to. Apply it everywhere on the page.</li>
 </ul>
 
 
@@ -575,6 +874,30 @@ This is some &lt;strong&gt;bold&lt;/strong&gt; text with &lt;a href="#"&gt;a lin
       </main>
       
         <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+        
+          
+          <a href="language/" class="md-footer__link md-footer__link--next" aria-label="Next: Language">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Language
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
   
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
@@ -605,7 +928,7 @@ This is some &lt;strong&gt;bold&lt;/strong&gt; text with &lt;a href="#"&gt;a lin
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": [], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["search.suggest", "search.highlight", "navigation.sections", "navigation.footer", "toc.follow"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="assets/javascripts/bundle.79ae519e.min.js"></script>

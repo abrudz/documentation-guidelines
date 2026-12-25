@@ -1,0 +1,1162 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../admonitions/">
+      
+      
+        <link rel="next" href="../links/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../documentation-assets/images/favicon-32.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>APL Code and Examples - Dyalog Documentation Guidelines</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../documentation-assets/css/main.css">
+    
+      <link rel="stylesheet" href="../documentation-assets/css/extra.css">
+    
+      <link rel="stylesheet" href="../styles/style-guide.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#apl-code-and-examples" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Dyalog Documentation Guidelines" class="md-header__button md-logo" aria-label="Dyalog Documentation Guidelines" data-md-component="logo">
+      
+  <img src="../documentation-assets/images/dyalog-logo_white.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Dyalog Documentation Guidelines
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              APL Code and Examples
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Dyalog/documentation-guidelines" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Dyalog Documentation Guidelines" class="md-nav__button md-logo" aria-label="Dyalog Documentation Guidelines" data-md-component="logo">
+      
+  <img src="../documentation-assets/images/dyalog-logo_white.svg" alt="logo">
+
+    </a>
+    Dyalog Documentation Guidelines
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Dyalog/documentation-guidelines" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writing
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Writing
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../language/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Language
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../terminology/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Terminology
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Page Content
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Page Content
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Page Structure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../admonitions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Admonitions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APL Code and Examples
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APL Code and Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#apl-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APL Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code-font" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Code Font
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inline-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inline Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code-blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Code Blocks
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Code Blocks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#apl-code-blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APL Code Blocks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#non-apl-code-blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Non-APL Code Blocks
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#apl-code-in-titles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APL Code +⌿÷≢⌹ in Titles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../links/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Links
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../figures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Figures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../formatting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formatting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference-pages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference Pages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../markdown/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Markdown and MkDocs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#apl-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APL Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code-font" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Code Font
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inline-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inline Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code-blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Code Blocks
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Code Blocks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#apl-code-blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APL Code Blocks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#non-apl-code-blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Non-APL Code Blocks
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#apl-code-in-titles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        APL Code +⌿÷≢⌹ in Titles
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="apl-code-and-examples">APL Code and Examples</h1>
+<h2 id="apl-code">APL Code</h2>
+<p>Every piece of APL code in the documentation, whether inline or in a code block, must:</p>
+<ul>
+<li>work with the default values of <code>⎕IO</code> and <code>⎕ML</code>, both <code>1</code>, unless there is a good reason to use other values, in which case the text states the values that the code uses.</li>
+<li>use a form that does not depend on <code>⎕ML</code> wherever one serves equally well. For example, <code>1⊃X</code> picks the first item whatever the value of <code>⎕ML</code>, whereas monadic <code>⊃</code> is <em>first</em> only when <code>⎕ML</code> is less than <code>2</code>, and <em>mix</em> otherwise.</li>
+<li>use array notation where appropriate.</li>
+<li>follow the current recommendations of Dyalog Ltd, including:<ul>
+<li>use <code>⎕←</code> rather than <code>⊢</code>, <code>⊣</code>, or <code>+</code> to display a shy result. None of the others displays anything when the example is run under <strong>dyalogscript</strong>, and monadic <code>+</code> is <em>conjugate</em>, so it alters a complex result: <code>+2j3</code> is <code>2J¯3</code>.</li>
+<li>use <code>⎕VGET</code> rather than <em>execute</em> (<code>⍎</code>) to obtain the value of a name.</li>
+</ul>
+</li>
+<li>run as shown, with every result and error message exactly as the interpreter displays it.</li>
+<li>define everything that it uses, or refer to a definition given earlier on the same page, for example, a definition that several examples share and that is given once at the top of the page. Do not refer to another page for a definition. Each page contains all the code that its examples need.</li>
+<li>define a tradfn or tradop in <code>∇</code> form, not with <code>⎕FX</code> or by showing the result of <code>⎕VR</code>.</li>
+<li>be minimal but complete.</li>
+<li>not depend on any environment that the text does not state.</li>
+<li>use relative, platform-neutral paths, unless the code is about a platform-specific path.</li>
+<li>show version-specific strings, such as installation paths, virtual-directory names, URLs, and banners, for the current version. When updating one, check the whole string, not only its version number.</li>
+<li>show results in the plain display, which assumes <code>]Boxing on</code> without showing the command that turns it on.</li>
+<li>use <code>]Display</code> or <code>DISPLAY</code> only when the extra information earns its place: distinguishing an empty character vector from an empty numeric one, showing rank and prototype, or exposing a nested structure that the plain display flattens.</li>
+</ul>
+<p>When the text refers to lines of a listing by number, for example, "lines <code>[45,47]</code> add the buttons to the form", check every reference against the listing, and check them again whenever the code or its numbering changes.</p>
+<p>Present code and its explanation in the same way throughout a document. The usual form is a complete listing followed by a walk-through, in which each sentence that explains a group of lines ends with a colon and is followed by an excerpt of those lines, copied from the listing. Do not explain one listing in a bullet list of line numbers and another through excerpts.</p>
+<h2 id="code-font">Code Font</h2>
+<p>Inline code and code blocks render in APL font unless the class "language-nonAPL" is used.</p>
+<p>Syntax highlighting is not enabled.</p>
+<p>Use a code span for every APL glyph, system name, code identifier, and literal value, for example, <code>⎕IO</code>, <code>X</code>, <code>0</code>, <code>1</code>, and <code>'en'</code>. Within a single example, list, or table, treat comparable items consistently: do not put some in a code span and leave others in plain text. Render non-APL literals with the <code>language-nonAPL</code> class, for example, <code class="language-nonAPL">true</code>, <code class="language-nonAPL">false</code>, and <code class="language-nonAPL">null</code>. Choose the font by the token's language: APL names and expressions go in an APL code span, while foreign type, class, and interface names (for example, .NET types) go in <code>language-nonAPL</code>, and file names go in bold. Do not place a code span inside an <code>example</code>-class element; the combination renders badly.</p>
+<h2 id="inline-code">Inline Code</h2>
+<p>Inline, use <code>&lt;code&gt;[your code here]&lt;/code&gt;</code> or single backticks <code>`[your code here]`</code>.</p>
+<p class="example">Example: APL code</p>
+
+<pre class="highlight"><code class="language-html">The average of a vector (`+⌿÷≢`) is the sum divided by the tally.</code></pre>
+<div class="example-output">
+<p>The average of a vector (<code>+⌿÷≢</code>) is the sum divided by the tally.</p>
+</div>
+<p class="example">Example: non-APL code</p>
+
+<pre class="highlight"><code class="language-html">&lt;code class="language-nonAPL"&gt;getpid()&lt;/code&gt; is common to all Unix platforms.</code></pre>
+<div class="example-output">
+<p><code class="language-nonAPL">getpid()</code> is common to all Unix platforms.</p>
+</div>
+<h2 id="code-blocks">Code Blocks</h2>
+<p>End the sentence that introduces a code block with a colon, not a full stop, so that the block reads as part of it. Where the sentence would otherwise end and a separate remark follows, join them with a semicolon and keep the colon at the end, as in "You can change MultiLine dynamically, using <code>⎕WS</code>:".</p>
+<p>A code block contains code in one language only, and its fence carries the tag for that language: <code>apl</code> for <a href="./#apl-code-blocks">APL code blocks</a> and <code>nonAPL</code> for <a href="./#non-apl-code-blocks">non-APL code blocks</a>. In an APL code block, indent each line of input by six spaces, as the Session does, and show output where the interpreter displays it, normally at the left margin.</p>
+<p>In a Session example, show a <code>∇</code> definition with the opening <code>∇</code> and header indented by six spaces, each line of the body indented by eight spaces (plus the indentation of any control structure it is in), and the closing <code>∇</code> indented by six spaces. Do not show line-number prompts.</p>
+<pre class="highlight"><code class="language-apl">      ∇ R←FOO
+        R←10
+      ∇
+      FOO
+10</code></pre>
+<p>Leave a single blank line on both sides of a fenced code block. Without it the fence is not recognised as a block boundary: the paragraph, the fence, and everything up to the next blank line are swallowed into a single <code>&lt;p&gt;</code>, so the prose renders as raw text and the code block is nested inside the paragraph. This bites hardest for a one-line explanation between two code blocks, which touches a fence above and below at once.</p>
+<pre class="highlight"><code class="language-markdown">Correct:
+
+      1
+
+Wrong:
+      2</code></pre>
+<h3 id="apl-code-blocks">APL Code Blocks</h3>
+<p>Code blocks use triple backticks with "apl" (lowercase) to denote the language.</p>
+<pre class="highlight"><code class="language-apl">      3+⍳10
+4 5 6 7 8 9 10 11 12 13</code></pre>
+<p class="example">Example: Using backticks</p>
+
+<pre class="highlight"><code>```apl
+      3+⍳10
+4 5 6 7 8 9 10 11 12 13
+```</code></pre>
+<pre class="highlight"><code class="language-apl">      3+⍳10
+4 5 6 7 8 9 10 11 12 13</code></pre>
+<h3 id="non-apl-code-blocks">Non-APL Code Blocks</h3>
+<p>Use triple backticks with "nonAPL".</p>
+<p class="example">Example: Using backticks</p>
+
+<pre class="highlight"><code>```nonAPL
+&gt;&gt;&gt; print("hello")   # Code block example
+hello
+```</code></pre>
+<pre class="highlight"><code class="language-nonAPL">&gt;&gt;&gt; print("hello")   # Code block example
+hello</code></pre>
+<h2 id="apl-code-in-titles">APL Code <span class="language-apl">+⌿÷≢⌹</span> in Titles</h2>
+<p>Try to avoid using APL code in headings – although it is rendered in APL font on the page, it is not rendered correctly in the navigation menus.</p>
+<p>If it is essential, use <code>&lt;span class="language-apl"&gt;</code> to add code to titles. </p>
+<p class="example">Example</p>
+
+<pre class="highlight"><code class="language-markdown">### APL Code &lt;span class="language-apl"&gt;+⌿÷≢⌹&lt;/span&gt; in Titles</code></pre>
+<h2 id="examples">Examples</h2>
+<p>Examples are used to demonstrate the functionality discussed.</p>
+<p>Introduce full examples with:</p>
+<pre class="highlight"><code>&lt;h* class="example"&gt;Example&lt;/h*&gt;</code></pre>
+<p>Where <code>&lt;h*&gt;</code> is a heading one level below the containing section. You must use an HTML <code>&lt;h&gt;</code> tag, both to include the <code>example</code> class and because headings written in HTML will not appear in the table of contents. Use "Example" for a single example and "Examples" when the section contains more than one.</p>
+<p>Exception – if there are several consecutive examples illustrating different things, they can each be introduced with "Example: &lt;text&gt;" if that helps to clarify things for the reader. Precede every example, and every example sub-heading, with a brief explanation of what it demonstrates; do not show output for its own sake. An example's label can carry a platform qualifier, for example, "Example (Microsoft Windows)".</p>
+<div class="admonition info">
+<p class="admonition-title">Information</p>
+<p>The examples in this document use <code>&lt;div class="example-output" markdown="1"&gt;</code> to provide a grey background that distinguishes examples from normal text. However, we do not use this convention in our actual documentation.</p>
+</div>
+<pre class="highlight"><code>&lt;h3 class="example"&gt;Example&lt;/h3&gt;
+
+This is an example</code></pre>
+<h3 class="example">Example</h3>
+
+<p>This is an example</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../admonitions/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Admonitions">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Admonitions
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../links/" class="md-footer__link md-footer__link--next" aria-label="Next: Links">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Links
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2015-2025 <strong><a href="https://dyalog.com" target="_blank" rel="noopener">Dyalog, LTD</a></strong>
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["search.suggest", "search.highlight", "navigation.sections", "navigation.footer", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
