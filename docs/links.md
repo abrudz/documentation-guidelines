@@ -26,14 +26,9 @@ Punctuation that belongs to the sentence goes outside the link text, not inside 
 
 In a statement or expression, link only the keyword or name, not the whole statement. Keep the statement in one code element by writing it as HTML, with the link inside: `<code>[:Signature](signature.md) type ← fnname ...</code>` and `<code>[⎕ML](ml.md)←2</code>`, not ``[`:Signature type ← fnname ...`](signature.md)`` or ``[`⎕ML←2`](ml.md)``. Do not split the statement into adjacent code spans, as in ``[`:Signature`](signature.md) `type ← fnname ...` ``: that breaks one statement into two code elements, and the space between them is set in the body font. Markdown is still processed inside the `<code>` element, so the link keeps its `.md` form and MkDocs rewrites and checks it as usual; for the same reason, escape any `*`, `_`, or `<` in the statement.
 
-### Internal Links
+### Descriptive Text
 
-Links can use text other than the URL when linking to:
-
-- a place within the same page
-- a page within the same document
-- a page or document within the same project
-- another document in a different Dyalog project
+Link text names or describes the target, whatever the target is: a place on the same page, another page or guide, another Dyalog project, or an external site.
 
 <h4 class="example">Example</h4>
 
@@ -45,9 +40,11 @@ The [Link User Guide](https://dyalog.github.io/link) describes...
 The [Link User Guide](https://dyalog.github.io/link) describes...
 </div>
 
-### Other Links
+### Visible Addresses
 
-Other links should be phrased so that the link is the URL for clarity.
+Show the address itself as the link text only where the reader needs the address, for example, a download location or a repository to clone.
+
+<h4 class="example">Example</h4>
 
 ```
 Link can be downloaded from [https://github.com/Dyalog/link](https://github.com/Dyalog/link)
