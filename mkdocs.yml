@@ -7,7 +7,14 @@ theme:
   favicon: documentation-assets/images/favicon-32.png
   language: en
   logo: documentation-assets/images/dyalog-logo_white.svg
+  features:
+    - search.suggest
+    - search.highlight
+    - navigation.sections
+    - navigation.footer
+    - toc.follow
 plugins:
+  - search
   - caption:
       table:
         enable: true
