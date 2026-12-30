@@ -955,7 +955,7 @@
 <ul>
 <li>If the array is simple and always a vector, use indexing: <code>Y[1]</code>, <code>Y[2]</code>, and so on.</li>
 <li>If any of its items can be nested, use <em>pick</em>: <code>1⊃Y</code>, <code>2⊃Y</code>, and so on. <code>Y[2]</code> is then an enclosure of the item rather than the item itself, and <code>1⊃Y</code> rather than <code>⊃Y</code> keeps the expression <a href="../code/#apl-code">independent of <code>⎕ML</code></a>.</li>
-<li>If the array can also be a scalar, write <code>⊃Y</code> instead of <code>1⊃Y</code> for its first item. <code>⊃Y</code> is the scalar itself when <code>Y</code> is a scalar, whereas <code>1⊃Y</code> and <code>Y[1]</code> signal <code>RANK ERROR</code>.</li>
+<li>If the array can also be a scalar, use <em>pick</em> even when the array is simple, and write <code>⊃Y</code> instead of <code>1⊃Y</code> for its first item: <code>⊃Y</code>, <code>2⊃Y</code>, and so on. <code>⊃Y</code> is the scalar itself when <code>Y</code> is a scalar, whereas <code>1⊃Y</code> and <code>Y[1]</code> signal <code>RANK ERROR</code>. Do not mix the forms, as in <code>⊃Y</code> followed by <code>Y[2]</code>.</li>
 </ul>
 <h2 id="variant-options">Variant Options</h2>
 <h3 id="headings-and-wording">Headings and Wording</h3>
