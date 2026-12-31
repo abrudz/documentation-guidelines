@@ -34,6 +34,7 @@ Refer to an item of an argument or result by the expression that selects it:
 - If the array is simple and always a vector, use indexing: `Y[1]`, `Y[2]`, and so on.
 - If any of its items can be nested, use _pick_: `1⊃Y`, `2⊃Y`, and so on. `Y[2]` is then an enclosure of the item rather than the item itself, and `1⊃Y` rather than `⊃Y` keeps the expression [independent of `⎕ML`](code.md#apl-code).
 - If the array can also be a scalar, use _pick_ even when the array is simple, and write `⊃Y` instead of `1⊃Y` for its first item: `⊃Y`, `2⊃Y`, and so on. `⊃Y` is the scalar itself when `Y` is a scalar, whereas `1⊃Y` and `Y[1]` signal `RANK ERROR`. Do not mix the forms, as in `⊃Y` followed by `Y[2]`.
+- If the first item can also be the whole argument, as the file name can be for `⎕NGET`, write `⊃⊆Y` for it: `⊃⊆Y`, `2⊃Y`, and so on. _Nest_ (`⊆`) encloses a simple array and leaves a nested one unchanged, so `⊃⊆Y` is the first item whether `Y` is that item alone, that item enclosed, or a vector whose other items are optional.
 
 ## Variant Options
 
